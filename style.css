@@ -155,3 +155,71 @@ footer {
         height: auto;
     }
 }
+
+#contact {
+    background: #f5f7fc;
+    padding: 70px 20px;
+    text-align: center;
+}
+
+.contact-details {
+    margin: 30px 0;
+    line-height: 2;
+    font-size: 16px;
+}
+
+.contact-details a {
+    color: #183b80;
+    text-decoration: none;
+}
+
+.contact-details a:hover {
+    text-decoration: underline;
+}
+
+.contact-buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.whatsapp-btn,
+.email-btn,
+.instagram-btn,
+.map-btn {
+    display: inline-block;
+    padding: 15px 25px;
+    border-radius: 8px;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.whatsapp-btn {
+    background: #25D366;
+}
+
+.email-btn {
+    background: #183b80;
+}
+
+.instagram-btn {
+    background: linear-gradient(45deg, #f09433,
+    #dc2743, #bc1888);
+}
+
+.map-btn {
+    background: #333333;
+}
+
+.whatsapp-btn:hover,
+.email-btn:hover,
+.instagram-btn:hover,
+.map-btn:hover {
+    transform: translateY(-4px);
+    opacity: 0.9;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+}
