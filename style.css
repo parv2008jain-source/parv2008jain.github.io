@@ -274,3 +274,25 @@ html {
     font-size: 45px;
     cursor: pointer;
 }
+
+#imageViewer {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.95);
+    z-index: 99999;
+    align-items: center;
+    justify-content: center;
+}
+
+#expandedImage {
+    width: auto;
+    height: auto;
+    max-width: 95vw;
+    max-height: 90vh;
+    object-fit: contain;
+}
+
+.product-card img {
+    cursor: zoom-in;
+}
+
