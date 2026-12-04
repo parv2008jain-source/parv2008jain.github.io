@@ -230,6 +230,16 @@ document.querySelectorAll(".product-card img").forEach(function(img) {
     Chat with us
 </a>
 
+<script>
+  if ("scrollRestoration" in history) {
+    history.scrollRestoration = "manual";
+  }
 
+  window.addEventListener("load", function () {
+    if (!window.location.hash) {
+      window.scrollTo(0, 0);
+    }
+  });
+</script>
 </body>
 </html>
