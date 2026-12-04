@@ -1,74 +1,192 @@
 
+/* ===================================
+   UMAJI CREATION - GLOBAL STYLING
+=================================== */
+
+:root {
+    --navy: #142B4A;
+    --ivory: #F8F4EC;
+    --gold: #B69A70;
+    --white: #FFFFFF;
+    --text: #333333;
+}
+
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+}
+
+html {
     scroll-behavior: smooth;
+    scroll-padding-top: 120px;
 }
 
 body {
     font-family: Arial, sans-serif;
     background: #faf9f6;
-    color: #333;
+    color: var(--text);
     line-height: 1.6;
 }
 
-header {
+/* ===================================
+   HEADER AND NAVIGATION
+=================================== */
+
+header.site-header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
     display: flex;
     align-items: center;
     justify-content: space-between;
-    padding: 15px 6%;
-    background: white;
-    flex-wrap: wrap;
+    padding: 12px 6%;
+    background: var(--navy);
+    box-shadow: 0 3px 15px rgba(0,0,0,0.08);
     gap: 15px;
 }
 
 .logo {
-    width: 75px;
+    width: 65px;
+    height: auto;
+    border-radius: 5px;
 }
 
 header h2 {
-    color: #193c91;
+    color: white;
+    font-family: Georgia, serif;
+    font-weight: normal;
+    font-size: 25px;
 }
 
-nav a {
+header nav {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 18px;
+}
+
+header nav a {
+    color: white;
     text-decoration: none;
-    color: #333;
-    margin: 8px;
-    font-weight: bold;
+    font-size: 14px;
+    font-weight: 600;
+    transition: color 0.3s ease;
 }
 
-nav a:hover {
-    color: #ff008c;
+header nav a:hover {
+    color: var(--gold);
 }
+
+/* ===================================
+   HERO SECTION
+=================================== */
 
 .hero {
-    background: linear-gradient(135deg, #142550, #193c91);
-    color: white;
-    padding: 100px 20px;
+    background: linear-gradient(
+        135deg, #f8f4ec, #e5d8c5
+    );
+    color: var(--navy);
+    padding: 100px 25px;
     text-align: center;
 }
 
-.hero h1 {
-    font-size: clamp(32px, 5vw, 55px);
-    margin-bottom: 20px;
+.hero-tag {
+    font-size: 12px;
+    letter-spacing: 4px;
+    color: #947344;
+    font-weight: bold;
 }
 
+.hero h1 {
+    font-family: Georgia, serif;
+    font-size: clamp(36px, 6vw, 76px);
+    font-weight: normal;
+    line-height: 1.15;
+    margin: 25px 0;
+    color: var(--navy);
+}
+
+.hero p {
+    font-size: 18px;
+    line-height: 1.8;
+    max-width: 650px;
+    margin: 20px auto 35px;
+    color: #555555;
+}
+
+.hero-buttons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 14px;
+}
+
+.hero .hero-buttons .hero-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 190px;
+    height: 48px;
+    padding: 0 8px;
+    margin: 0;
+    border: 1px solid var(--navy);
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+.hero .btn.hero-button {
+    background: var(--navy);
+    color: white;
+}
+
+.hero .outline-btn.hero-button {
+    background: transparent;
+    color: var(--navy);
+}
+
+.hero .btn.hero-button:hover {
+    background: #29496d;
+}
+
+.hero .outline-btn.hero-button:hover {
+    background: var(--navy);
+    color: white;
+}
+
+/* ===================================
+   GENERAL BUTTONS
+=================================== */
+
 .btn {
-    display: inline-block;
-    background: #ff008c;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--navy);
     color: white;
     padding: 12px 24px;
     margin-top: 20px;
     text-decoration: none;
     border-radius: 6px;
-    font-weight: bold;
-    transition: 0.3s;
+    font-weight: 600;
+    font-size: 14px;
+    transition: all 0.3s ease;
 }
 
 .btn:hover {
-    background: #c90070;
+    background: #29496d;
+    transform: translateY(-2px);
 }
+
+/* ===================================
+   GENERAL SECTIONS
+=================================== */
 
 section {
     padding: 65px 6%;
@@ -76,100 +194,183 @@ section {
 }
 
 section h2 {
-    color: #193c91;
-    font-size: 32px;
+    font-family: Georgia, serif;
+    color: var(--navy);
+    font-size: clamp(28px, 4vw, 42px);
+    font-weight: normal;
     margin-bottom: 20px;
-}
-
-.hero h1 {
-    color: white;
 }
 
 #about p {
     max-width: 800px;
     margin: auto;
+    font-size: 16px;
+    line-height: 1.8;
 }
 
-.product-grid {
+/* ===================================
+   FABRIC COLLECTIONS
+=================================== */
+
+#collections {
+    background: #faf9f6;
+}
+
+#collections .product-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
-    gap: 30px;
-    margin-top: 40px;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+    max-width: 1250px;
+    margin: 40px auto 0;
 }
 
-.product-card {
+#collections .product-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
     background: white;
-    padding: 15px;
+    padding: 18px;
     border-radius: 12px;
-    box-shadow: 0 5px 20px #00000012;
-    transition: 0.3s;
+    min-width: 0;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.07);
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
 }
 
 .product-card:hover {
-    transform: translateY(-5px);
+    transform: translateY(-6px);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.12);
 }
 
-.product-card img {
+#collections .product-card img {
     width: 100%;
-    height: 420px;
+    height: 280px;
     object-fit: contain;
     background: #f5f2ed;
     border-radius: 8px;
+    cursor: zoom-in;
+    transition: transform 0.3s ease;
+}
+
+.product-card img:hover {
+    transform: scale(1.03);
 }
 
 .product-card h3 {
-    color: #193c91;
-    margin: 15px 0 10px;
+    color: var(--navy);
+    font-size: 20px;
+    margin: 18px 0 10px;
 }
 
-#contact {
-    background: #eaf0fa;
+#collections .product-card p {
+    font-size: 16px;
+    color: #666;
+    line-height: 1.6;
+    margin-bottom: 22px;
 }
 
-footer {
-    background: #142550;
+#collections .product-card .btn {
+    margin-top: auto;
+    background: var(--navy);
     color: white;
-    padding: 25px;
-    text-align: center;
 }
 
-@media (max-width: 600px) {
-    header {
-        justify-content: center;
-        text-align: center;
-    }
-
-    nav {
-        width: 100%;
-    }
-
-    nav a {
-        display: inline-block;
-    }
-
-    .hero {
-        padding: 65px 15px;
-    }
-
-    .product-card img {
-        height: auto;
-    }
+#collections .product-card .btn:hover {
+    background: #29496d;
 }
+
+/* ===================================
+   WHY CHOOSE US
+=================================== */
+
+#why-us {
+    background: var(--ivory);
+    padding: 75px 6%;
+}
+
+.section-tag {
+    color: #947344;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 4px;
+}
+
+#why-us h2 {
+    font-family: Georgia, serif;
+    font-weight: normal;
+    color: var(--navy);
+    margin-top: 20px;
+}
+
+.section-description {
+    color: #666;
+    max-width: 650px;
+    margin: auto;
+}
+
+.benefits-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 24px;
+    max-width: 1250px;
+    margin: 40px auto 0;
+}
+
+.benefit-card {
+    background: white;
+    padding: 30px 20px;
+    border-radius: 8px;
+    border-bottom: 3px solid var(--gold);
+    transition: all 0.3s ease;
+}
+
+.benefit-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.07);
+}
+
+.benefit-number {
+    font-family: Georgia, serif;
+    font-size: 40px;
+    color: var(--gold);
+}
+
+.benefit-card h3 {
+    color: var(--navy);
+    margin: 15px 0;
+    font-size: 21px;
+}
+
+.benefit-card p {
+    color: #666;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+/* ===================================
+   CONTACT SECTION
+=================================== */
 
 #contact {
-    background: #f5f7fc;
+    background: #f1eee8;
     padding: 70px 20px;
     text-align: center;
 }
 
+#contact > p {
+    max-width: 700px;
+    margin: 8px auto;
+}
+
 .contact-details {
-    margin: 30px 0;
+    margin: 30px auto;
     line-height: 2;
     font-size: 16px;
+    overflow-wrap: anywhere;
 }
 
 .contact-details a {
-    color: #183b80;
+    color: var(--navy);
     text-decoration: none;
 }
 
@@ -181,7 +382,7 @@ footer {
     display: flex;
     justify-content: center;
     flex-wrap: wrap;
-    gap: 15px;
+    gap: 14px;
     margin-top: 30px;
 }
 
@@ -189,77 +390,53 @@ footer {
 .email-btn,
 .instagram-btn,
 .map-btn {
-    display: inline-block;
-    padding: 15px 25px;
-    border-radius: 8px;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    min-width: 190px;
+    min-height: 48px;
+    padding: 12px 20px;
+    border-radius: 6px;
     color: white;
+    background: var(--navy);
     text-decoration: none;
-    font-weight: bold;
-    transition: 0.3s;
+    font-size: 14px;
+    font-weight: 600;
+    transition: all 0.3s ease;
 }
 
 .whatsapp-btn {
-    background: #25D366;
-}
-
-.email-btn {
-    background: #183b80;
-}
-
-.instagram-btn {
-    background: linear-gradient(45deg, #f09433,
-    #dc2743, #bc1888);
-}
-
-.map-btn {
-    background: #333333;
+    background: #16784b;
 }
 
 .whatsapp-btn:hover,
 .email-btn:hover,
 .instagram-btn:hover,
 .map-btn:hover {
-    transform: translateY(-4px);
+    transform: translateY(-3px);
     opacity: 0.9;
-    box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.12);
 }
 
-html {
-    scroll-behavior: smooth;
-}
+/* ===================================
+   IMAGE ENLARGEMENT
+=================================== */
 
-.product-card {
-    transition: transform 0.3s ease,
-                box-shadow 0.3s ease;
-}
-
-.product-card:hover {
-    transform: translateY(-6px);
-    box-shadow: 0 12px 30px rgba(0,0,0,0.12);
-}
-
-.product-card img {
-    cursor: zoom-in;
-    transition: transform 0.3s ease;
-}
-
-.product-card img:hover {
-    transform: scale(1.03);
-}
-
-.image-viewer {
+#imageViewer {
     display: none;
     position: fixed;
     inset: 0;
-    background: rgba(0,0,0,0.92);
-    z-index: 9999;
+    background: rgba(0,0,0,0.95);
+    z-index: 99999;
     justify-content: center;
     align-items: center;
 }
 
-.image-viewer img {
-    max-width: 90vw;
-    max-height: 88vh;
+#expandedImage {
+    width: auto;
+    height: auto;
+    max-width: 95vw;
+    max-height: 85vh;
     object-fit: contain;
     border-radius: 8px;
 }
@@ -275,33 +452,15 @@ html {
     cursor: pointer;
 }
 
-#imageViewer {
-    position: fixed;
-    inset: 0;
-    background: rgba(0,0,0,0.95);
-    z-index: 99999;
-    align-items: center;
-    justify-content: center;
-}
-
-#expandedImage {
-    width: auto;
-    height: auto;
-    max-width: 95vw;
-    max-height: 90vh;
-    object-fit: contain;
-}
-
-.product-card img {
-    cursor: zoom-in;
-}
-
+/* ===================================
+   FLOATING WHATSAPP BUTTON
+=================================== */
 
 .floating-whatsapp {
     position: fixed;
     bottom: 25px;
     right: 25px;
-    background: #25D366;
+    background: #16784b;
     color: white;
     padding: 12px 20px;
     border-radius: 50px;
@@ -310,181 +469,202 @@ html {
     gap: 10px;
     text-decoration: none;
     font-weight: bold;
+    font-size: 14px;
     box-shadow: 0 4px 15px rgba(0,0,0,0.2);
-    z-index: 1000;
+    z-index: 1001;
     transition: all 0.3s ease;
 }
 
 .floating-whatsapp img {
-    width: 30px;
-    height: 30px;
+    width: 28px;
+    height: 28px;
 }
 
 .floating-whatsapp:hover {
     background: #128C7E;
-    transform: translateY(-5px);
+    transform: translateY(-4px);
 }
 
-@media (max-width: 600px) {
+/* ===================================
+   FOOTER
+=================================== */
+
+footer {
+    background: var(--navy);
+    color: white;
+    padding: 40px 20px 85px;
+    text-align: center;
+}
+
+footer h3 {
+    font-family: Georgia, serif;
+    font-weight: normal;
+    font-size: 27px;
+    margin-bottom: 18px;
+}
+
+footer .footer-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+footer .footer-links a {
+    color: #e5d8c5;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+footer .footer-links a:hover {
+    color: white;
+}
+
+footer p {
+    color: #c5cbd4;
+    font-size: 13px;
+}
+
+/* ===================================
+   TABLET RESPONSIVENESS
+=================================== */
+
+@media (max-width: 800px) {
+
+    header.site-header {
+        justify-content: center;
+        text-align: center;
+        flex-wrap: wrap;
+    }
+
+    header nav {
+        width: 100%;
+    }
+
+    #collections .product-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .benefits-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .hero {
+        padding: 80px 20px;
+    }
+}
+
+/* ===================================
+   MOBILE RESPONSIVENESS
+=================================== */
+
+@media (max-width: 520px) {
+
+    html {
+        scroll-padding-top: 180px;
+    }
+
+    header.site-header {
+        padding: 10px 15px;
+        gap: 10px;
+    }
+
+    .logo {
+        width: 45px;
+    }
+
+    header h2 {
+        font-size: 22px;
+    }
+
+    .site-header nav {
+        gap: 10px;
+    }
+
+    header nav a {
+        font-size: 12px;
+    }
+
+    .hero {
+        padding: 65px 18px;
+    }
+
+    .hero-tag {
+        font-size: 10px;
+        letter-spacing: 2px;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    section {
+        padding: 45px 5%;
+    }
+
+    #collections .product-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    #collections .product-card img {
+        height: 280px;
+    }
+
+    .benefits-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-buttons {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .contact-buttons a {
+        width: 230px;
+        max-width: 100%;
+    }
+
     .floating-whatsapp {
         bottom: 15px;
         right: 15px;
         padding: 10px 15px;
-        font-size: 13px;
+        font-size: 12px;
+    }
+
+    .floating-whatsapp img {
+        width: 24px;
+        height: 24px;
     }
 }
 
-.hero {
-    background: linear-gradient(135deg, #f8f4ec, #e5d8c5);
-    color: #18254a;
-    padding: 110px 25px;
-    text-align: center;
+/* ===================================
+   ACCESSIBILITY
+=================================== */
+
+a:focus-visible,
+button:focus-visible {
+    outline: 3px solid var(--gold);
+    outline-offset: 4px;
 }
 
-.hero-tag {
-    font-size: 12px;
-    letter-spacing: 4px;
-    color: #947344;
-    font-weight: bold;
-}
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
 
-.hero h1 {
-    font-family: Georgia, serif;
-    font-size: clamp(40px, 6vw, 76px);
-    font-weight: normal;
-    line-height: 1.15;
-    margin: 25px 0;
-    color: #18254a;
+    *, *::before, *::after {
+        transition: none !important;
+        animation: none !important;
+    }
 }
-
-.hero p {
-    font-size: 18px;
-    line-height: 1.8;
-    max-width: 650px;
-    margin: 20px auto 35px;
-    color: #555555;
-}
-
-.hero-buttons {
-    display: flex;
-    justify-content: center;
-    flex-wrap: wrap;
-    gap: 15px;
-}
-
-.hero .btn {
-    background: #18254a;
-    color: white;
-    padding: 15px 28px;
-    border-radius: 5px;
-}
-
-.outline-btn {
-    border: 1px solid #18254a;
-    color: #18254a;
-    padding: 15px 28px;
-    border-radius: 5px;
-    text-decoration: none;
-    transition: 0.3s;
-}
-
-.outline-btn:hover {
-    background: #18254a;
-    color: white;
-}
-
-#why-us {
-    background: #f8f4ec;
-    padding: 85px 6%;
-}
-
-.section-tag {
-    color: #947344;
-    font-size: 12px;
-    font-weight: bold;
-    letter-spacing: 4px;
-}
-
-#why-us h2 {
-    font-family: Georgia, serif;
-    font-weight: normal;
-    font-size: clamp(30px, 4vw, 45px);
-    color: #18254a;
-    margin-top: 20px;
-}
-
-.section-description {
-    color: #666;
-    max-width: 650px;
-    margin: auto;
-}
-
-.benefits-grid {
-    display: grid;
-    grid-template-columns:
-        repeat(auto-fit, minmax(min(100%, 230px), 1fr));
-    gap: 25px;
-    margin-top: 45px;
-}
-
-.benefit-card {
-    background: white;
-    padding: 35px 25px;
-    border-radius: 8px;
-    border-bottom: 3px solid #b69a70;
-    transition: 0.3s ease;
-}
-
-.benefit-card:hover {
-    transform: translateY(-7px);
-    box-shadow: 0 10px 25px #00000010;
-}
-
-.benefit-number {
-    font-family: Georgia, serif;
-    font-size: 40px;
-    color: #b69a70;
-}
-
-.benefit-card h3 {
-    color: #18254a;
-    margin: 15px 0;
-    font-size: 21px;
-}
-
-.benefit-card p {
-    color: #666;
-    font-size: 15px;
-    line-height: 1.8;
-}
-
-.filter-buttons {
-    display: flex;
-    justify-content: center;
-    flex-wrap: wrap;
-    gap: 12px;
-    margin: 30px 0 40px;
-}
-
-.filter-btn {
-    background: transparent;
-    color: #18254a;
-    border: 1px solid #18254a;
-    padding: 12px 22px;
-    border-radius: 30px;
-    font-size: 14px;
-    font-weight: 500;
-    cursor: pointer;
-    transition: all 0.3s ease;
-}
-
-.filter-btn:hover {
-    background: #eee5d7;
-}
-
-.filter-btn.active {
-    background: #18254a;
-    color: white;
-    border-color: #18254a;
-}
-
