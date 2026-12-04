@@ -5,141 +5,323 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Umaji Creation | Wholesale Fabrics</title>
+    <meta name="description" content="Discover wholesale linen, cotton, polyester, polycotton and blended fabrics from Umaji Creation, Mumbai.">
     <link rel="stylesheet" href="style.css">
-    <style>
-.hero-button {
+
+<style>
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 120px;
+}
+
+body {
+    margin: 0;
+    overflow-x: clip;
+}
+
+.site-header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: #142B4A;
+    color: white;
+}
+
+.site-header nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 18px;
+}
+
+.site-header nav a {
+    color: white;
+    text-decoration: none;
+}
+
+.site-header nav a:hover {
+    color: #D8C39A;
+}
+
+.hero .hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 14px;
+}
+
+.hero .hero-buttons .hero-button {
     display: inline-flex;
     justify-content: center;
     align-items: center;
     width: 190px;
+    min-height: 48px;
     height: 48px;
     box-sizing: border-box;
-    padding: 0;
+    padding: 0 8px;
+    margin: 0;
     font-size: 14px;
     font-weight: 600;
+    line-height: 1.2;
     text-align: center;
+    border: 1px solid #142B4A;
 }
-</style>
-    <style>
-.quick-nav {
-    position: sticky;
-    top: 0;
-    z-index: 1000;
-    display: flex;
-    justify-content: center;
-    flex-wrap: wrap;
-    gap: 25px;
+
+.hero .btn.hero-button,
+#collections .product-card .btn {
     background: #142B4A;
-    padding: 18px 10px;
-}
-
-.quick-nav a {
     color: white;
-    text-decoration: none;
-    font-size: 14px;
-    font-weight: 600;
 }
 
-.quick-nav a:hover {
-    color: #B49A67;
+.hero .outline-btn.hero-button {
+    background: transparent;
+    color: #142B4A;
 }
 
-html {
-    scroll-behavior: smooth;
-    scroll-padding-top: 100px;
+#collections .product-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+}
+
+#collections .product-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-width: 0;
+}
+
+#collections .product-card img {
+    width: 100%;
+    height: 280px;
+    object-fit: contain;
+    cursor: zoom-in;
+}
+
+#collections .product-card .btn {
+    margin-top: auto;
+}
+
+#about p,
+#collections .product-card p {
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+footer .footer-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 16px;
+    margin-bottom: 12px;
+}
+
+footer .footer-links a {
+    color: inherit;
+}
+
+#imageViewer {
+    z-index: 2000;
+}
+
+@media (max-width: 800px) {
+    #collections .product-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .site-header {
+        flex-wrap: wrap;
+    }
+}
+
+@media (max-width: 520px) {
+    #collections .product-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .site-header nav {
+        gap: 10px;
+    }
+
+    html {
+        scroll-padding-top: 180px;
+    }
 }
 </style>
+
+<script>
+if ("scrollRestoration" in history) {
+    history.scrollRestoration = "manual";
+}
+</script>
+
 </head>
+
 <body>
-<nav class="quick-nav">
-    <a href="#home">Home</a>
-    <a href="#about">About Us</a>
-    <a href="#collections">Collections</a>
-    <a href="#contact">Contact</a>
-</nav>
-<header>
+
+<header class="site-header">
+
     <img src="LOGO.jpeg" alt="Umaji Creation Logo" class="logo">
+
     <h2>Umaji Creation</h2>
-    <nav>
+
+    <nav aria-label="Main navigation">
         <a href="#home">Home</a>
         <a href="#about">About Us</a>
         <a href="#collections">Collections</a>
         <a href="#contact">Contact</a>
     </nav>
+
 </header>
 
-
 <section class="hero" id="home">
-    <span class="hero-tag">DESIGNED IN INDIA • WHOLESALE FABRICS</span>
+
+    <span class="hero-tag">
+        DESIGNED IN INDIA • WHOLESALE FABRICS
+    </span>
 
     <h1>Beyond Fabric.<br>Endless Possibilities.</h1>
 
-    <p>Discover thoughtfully crafted textiles that bring creativity, quality and contemporary fashion together.</p>
+    <p>
+        Discover thoughtfully crafted textiles that bring
+        creativity, quality and contemporary fashion together.
+    </p>
 
     <div class="hero-buttons">
-        <a href="#collections" class="btn">Explore Collections</a>
-        <a href="#contact" class="outline-btn">Partner With Us</a>
+
+        <a href="#collections" class="btn hero-button">
+            Explore Collections
+        </a>
+
+        <a href="#contact" class="outline-btn hero-button">
+            Partner With Us
+        </a>
+
     </div>
+
 </section>
 
-
 <section id="about">
+
     <h2>About Us</h2>
-    <p>Umaji Creation specialises in designing and wholesaling fabrics for small-scale businesses, retailers and garment manufacturers. Our range includes linen, cotton, polyester, polycotton and blended fabrics.</p>
+
+    <p>
+        Umaji Creation specialises in designing and wholesaling
+        fabrics for small-scale businesses, retailers and garment
+        manufacturers. Our range includes linen, cotton, polyester,
+        polycotton and blended fabrics.
+    </p>
+
 </section>
 
 <section id="collections">
+
     <h2>Our Fabric Collections</h2>
+
     <p>Discover endless possibilities with our textile designs.</p>
 
     <div class="product-grid">
 
         <div class="product-card" data-category="ml60">
+
             <img src="ml60.png" alt="M.L 60 Collection">
+
             <h3>M.L 60 Collection</h3>
-            <p>Versatile striped fabrics for contemporary and traditional outfits.</p>
-            <a href="https://wa.me/919270014933?text=Hello%20Umaji%20Creation,%20I%20am%20interested%20in%20your%20ML%2060%20Collection.%20Please%20share%20wholesale%20details." class="btn" target="_blank" rel="noopener">Enquire Now</a>
+
+            <p>
+                Versatile striped fabrics for contemporary
+                and traditional outfits.
+            </p>
+
+            <a href="https://wa.me/919270014933?text=Hello%20Umaji%20Creation,%20I%20am%20interested%20in%20your%20ML%2060%20Collection.%20Please%20share%20wholesale%20details."
+               class="btn" target="_blank" rel="noopener">
+                Enquire Now
+            </a>
+
         </div>
 
         <div class="product-card" data-category="ml60">
+
             <img src="M.L 60 2. jpeg" alt="ML 60 Styling">
+
             <h3>M.L 60 Styling</h3>
+
             <p>Elegant designs for everyday and festive wear.</p>
-           <a href="https://wa.me/919270014933?text=Hello%20Umaji%20Creation,%20I%20am%20interested%20in%20your%20ML%2060%20Styling%20Collection." class="btn" target="_blank" rel="noopener">Enquire Now</a>
+
+            <a href="https://wa.me/919270014933?text=Hello%20Umaji%20Creation,%20I%20am%20interested%20in%20your%20ML%2060%20Styling%20Collection."
+               class="btn" target="_blank" rel="noopener">
+                Enquire Now
+            </a>
+
         </div>
 
         <div class="product-card" data-category="ml60">
+
             <img src="ml60blue.png" alt="Blue Striped Collection">
+
             <h3>Blue Striped Collection</h3>
+
             <p>Fabric inspiration for Indian and Western fashion.</p>
-            <a href="https://wa.me/919270014933?text=Hello%20Umaji%20Creation,%20I%20am%20interested%20in%20your%20Blue%20Striped%20Collection." class="btn" target="_blank" rel="noopener">Enquire Now</a>
+
+            <a href="https://wa.me/919270014933?text=Hello%20Umaji%20Creation,%20I%20am%20interested%20in%20your%20Blue%20Striped%20Collection."
+               class="btn" target="_blank" rel="noopener">
+                Enquire Now
+            </a>
+
         </div>
 
         <div class="product-card" data-category="menswear">
+
             <img src="ml60men.png" alt="Menswear Collection">
+
             <h3>Menswear Collection</h3>
+
             <p>Stylish fabric designs for shirts and kurtas.</p>
-            <a href="https://wa.me/919270014933?text=Hello%20Umaji%20Creation,%20I%20am%20interested%20in%20your%20Menswear%20Collection." class="btn" target="_blank" rel="noopener">Enquire Now</a>
+
+            <a href="https://wa.me/919270014933?text=Hello%20Umaji%20Creation,%20I%20am%20interested%20in%20your%20Menswear%20Collection."
+               class="btn" target="_blank" rel="noopener">
+                Enquire Now
+            </a>
+
         </div>
 
         <div class="product-card" data-category="mle">
+
             <img src="M.l.E. png" alt="Cotton Blend">
+
             <h3>M.L.E Cotton Blend</h3>
+
             <p>56-inch cotton blend fabrics in pastel shades.</p>
-           <a href="https://wa.me/919270014933?text=Hello%20Umaji%20Creation,%20I%20am%20interested%20in%20your%20MLE%20Cotton%20Blend%20Collection." class="btn" target="_blank" rel="noopener">Enquire Now</a>
+
+            <a href="https://wa.me/919270014933?text=Hello%20Umaji%20Creation,%20I%20am%20interested%20in%20your%20MLE%20Cotton%20Blend%20Collection."
+               class="btn" target="_blank" rel="noopener">
+                Enquire Now
+            </a>
+
         </div>
 
         <div class="product-card" data-category="polycotton">
+
             <img src="poly cotton.png" alt="Polycotton Fabric">
+
             <h3>Polycotton Collection</h3>
+
             <p>44-inch woven check fabric for coordinated outfits.</p>
-            <a href="https://wa.me/919270014933?text=Hello%20Umaji%20Creation,%20I%20am%20interested%20in%20your%20Polycotton%20Collection." class="btn" target="_blank" rel="noopener">Enquire Now</a>
+
+            <a href="https://wa.me/919270014933?text=Hello%20Umaji%20Creation,%20I%20am%20interested%20in%20your%20Polycotton%20Collection."
+               class="btn" target="_blank" rel="noopener">
+                Enquire Now
+            </a>
+
         </div>
 
     </div>
+
 </section>
 
 <section id="why-us">
+
     <span class="section-tag">THE UMAJI DIFFERENCE</span>
 
     <h2>Why Choose Umaji Creation?</h2>
@@ -152,63 +334,96 @@ html {
     <div class="benefits-grid">
 
         <div class="benefit-card">
+
             <span class="benefit-number">01</span>
+
             <h3>Creative Designs</h3>
-            <p>Thoughtfully designed fabrics inspired
-            by contemporary fashion and traditional styles.</p>
+
+            <p>
+                Thoughtfully designed fabrics inspired
+                by contemporary fashion and traditional styles.
+            </p>
+
         </div>
 
         <div class="benefit-card">
+
             <span class="benefit-number">02</span>
+
             <h3>Diverse Collections</h3>
-            <p>Explore linen, cotton, polyester,
-            polycotton and blended fabrics.</p>
+
+            <p>
+                Explore linen, cotton, polyester,
+                polycotton and blended fabrics.
+            </p>
+
         </div>
 
         <div class="benefit-card">
+
             <span class="benefit-number">03</span>
+
             <h3>Wholesale Solutions</h3>
-            <p>Fabric collections tailored to the needs
-            of retailers and small-scale businesses.</p>
+
+            <p>
+                Fabric collections tailored to the needs
+                of retailers and small-scale businesses.
+            </p>
+
         </div>
 
         <div class="benefit-card">
+
             <span class="benefit-number">04</span>
+
             <h3>Business Partnerships</h3>
-            <p>Building meaningful relationships
-            through creativity and collaboration.</p>
+
+            <p>
+                Building meaningful relationships
+                through creativity and collaboration.
+            </p>
+
         </div>
 
     </div>
+
 </section>
 
-
 <section id="contact">
+
     <h2>Partner With Us</h2>
+
     <p>Let's create something extraordinary together.</p>
-    <p>Connect with Umaji Creation for wholesale enquiries,
-    fabric collections and business collaborations.</p>
+
+    <p>
+        Connect with Umaji Creation for wholesale enquiries,
+        fabric collections and business collaborations.
+    </p>
 
     <div class="contact-details">
 
-        <p><strong>Email:</strong>
+        <p>
+            <strong>Email:</strong>
             <a href="mailto:Mayank_j@hotmail.com">
                 Mayank_j@hotmail.com
             </a>
         </p>
 
-        <p><strong>WhatsApp:</strong>
+        <p>
+            <strong>WhatsApp:</strong>
             <a href="https://wa.me/919270014933">
                 +91 9270014933
             </a>
         </p>
 
-        <p><strong>Address:</strong><br>
+        <p>
+            <strong>Address:</strong><br>
             105, Dadi Seth Agyari Lane, 1st Floor,<br>
             Kalbadevi, Mumbai - 400002, India
         </p>
 
-        <p><strong>Instagram:</strong>
+        <p>
+            <strong>Instagram:</strong>
             <a href="https://www.instagram.com/umaji_creations/"
                target="_blank" rel="noopener noreferrer">
                 @umaji_creations
@@ -243,29 +458,54 @@ html {
         </a>
 
     </div>
+
 </section>
 
-
 <footer>
+
+    <h3>Umaji Creation</h3>
+
+    <div class="footer-links">
+
+        <a href="#home">Home</a>
+        <a href="#about">About Us</a>
+        <a href="#collections">Collections</a>
+        <a href="#contact">Contact</a>
+
+    </div>
+
     <p>© 2026 Umaji Creation. All Rights Reserved.</p>
+
 </footer>
 
-
-
-
-<div id="imageViewer" class="image-viewer"
+<div id="imageViewer"
+     class="image-viewer"
      onclick="this.style.display='none'">
-    <button class="close-viewer">&times;</button>
+
+    <button type="button"
+            class="close-viewer"
+            aria-label="Close image viewer">
+        &times;
+    </button>
+
     <img id="expandedImage" alt="Enlarged fabric">
+
 </div>
 
 <script>
+
 document.querySelectorAll(".product-card img").forEach(function(img) {
+
     img.onclick = function() {
+
         document.getElementById("expandedImage").src = this.src;
+
         document.getElementById("imageViewer").style.display = "flex";
+
     };
+
 });
+
 </script>
 
 <a href="https://wa.me/919270014933?text=Hello%20Umaji%20Creation,%20I%20would%20like%20to%20enquire%20about%20your%20fabrics."
@@ -273,49 +513,35 @@ document.querySelectorAll(".product-card img").forEach(function(img) {
    target="_blank"
    rel="noopener"
    aria-label="Chat with Umaji Creation on WhatsApp">
+
     <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg"
          alt="WhatsApp">
+
     Chat with us
+
 </a>
 
 <script>
-  if ("scrollRestoration" in history) {
-    history.scrollRestoration = "manual";
-  }
 
-  window.addEventListener("load", function () {
-    if (!window.location.hash) {
-      window.scrollTo(0, 0);
+window.addEventListener("load", function () {
+
+    if (!location.hash) {
+        window.scrollTo({
+            top: 0,
+            behavior: "instant"
+        });
     }
-  });
-</script>
-    
-<script>
-const filterButtons = document.querySelectorAll(".filter-btn");
-const productCards = document.querySelectorAll(".product-card");
 
-filterButtons.forEach(button => {
-    button.addEventListener("click", () => {
-
-        filterButtons.forEach(btn => {
-            btn.classList.remove("active");
-        });
-
-        button.classList.add("active");
-
-        const category = button.dataset.filter;
-
-        productCards.forEach(card => {
-            if (category === "all" ||
-                card.dataset.category === category) {
-                card.style.display = "";
-            } else {
-                card.style.display = "none";
-            }
-        });
-
-    });
 });
+
+document.addEventListener("keydown", function(event) {
+
+    if (event.key === "Escape") {
+        document.getElementById("imageViewer").style.display = "none";
+    }
+
+});
+
 </script>
 
 </body>
