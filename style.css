@@ -458,3 +458,33 @@ html {
     line-height: 1.8;
 }
 
+.filter-buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 30px 0 40px;
+}
+
+.filter-btn {
+    background: transparent;
+    color: #18254a;
+    border: 1px solid #18254a;
+    padding: 12px 22px;
+    border-radius: 30px;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.filter-btn:hover {
+    background: #eee5d7;
+}
+
+.filter-btn.active {
+    background: #18254a;
+    color: white;
+    border-color: #18254a;
+}
+
