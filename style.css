@@ -392,3 +392,69 @@ html {
     background: #18254a;
     color: white;
 }
+
+#why-us {
+    background: #f8f4ec;
+    padding: 85px 6%;
+}
+
+.section-tag {
+    color: #947344;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 4px;
+}
+
+#why-us h2 {
+    font-family: Georgia, serif;
+    font-weight: normal;
+    font-size: clamp(30px, 4vw, 45px);
+    color: #18254a;
+    margin-top: 20px;
+}
+
+.section-description {
+    color: #666;
+    max-width: 650px;
+    margin: auto;
+}
+
+.benefits-grid {
+    display: grid;
+    grid-template-columns:
+        repeat(auto-fit, minmax(min(100%, 230px), 1fr));
+    gap: 25px;
+    margin-top: 45px;
+}
+
+.benefit-card {
+    background: white;
+    padding: 35px 25px;
+    border-radius: 8px;
+    border-bottom: 3px solid #b69a70;
+    transition: 0.3s ease;
+}
+
+.benefit-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 10px 25px #00000010;
+}
+
+.benefit-number {
+    font-family: Georgia, serif;
+    font-size: 40px;
+    color: #b69a70;
+}
+
+.benefit-card h3 {
+    color: #18254a;
+    margin: 15px 0;
+    font-size: 21px;
+}
+
+.benefit-card p {
+    color: #666;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
