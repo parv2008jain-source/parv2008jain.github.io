@@ -333,3 +333,62 @@ html {
         font-size: 13px;
     }
 }
+
+.hero {
+    background: linear-gradient(135deg, #f8f4ec, #e5d8c5);
+    color: #18254a;
+    padding: 110px 25px;
+    text-align: center;
+}
+
+.hero-tag {
+    font-size: 12px;
+    letter-spacing: 4px;
+    color: #947344;
+    font-weight: bold;
+}
+
+.hero h1 {
+    font-family: Georgia, serif;
+    font-size: clamp(40px, 6vw, 76px);
+    font-weight: normal;
+    line-height: 1.15;
+    margin: 25px 0;
+    color: #18254a;
+}
+
+.hero p {
+    font-size: 18px;
+    line-height: 1.8;
+    max-width: 650px;
+    margin: 20px auto 35px;
+    color: #555555;
+}
+
+.hero-buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.hero .btn {
+    background: #18254a;
+    color: white;
+    padding: 15px 28px;
+    border-radius: 5px;
+}
+
+.outline-btn {
+    border: 1px solid #18254a;
+    color: #18254a;
+    padding: 15px 28px;
+    border-radius: 5px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.outline-btn:hover {
+    background: #18254a;
+    color: white;
+}
